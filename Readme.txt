@@ -2,6 +2,6 @@ API Paths
 
 /menu/
 /menu/<id>
-/booking/tables/
+/bookings/
 /auth/users/
 /token/login/
